@@ -1,0 +1,70 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.streakCard {
+  background: #FFF8EE;
+  border-radius: 14px;
+  border: 1px solid #f0e4cc;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.streakNum {
+  font-size: 28px;
+  color: #e8834a;
+  font-weight: 600;
+  line-height: 1;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.streakSub {
+  font-size: 11px;
+  color: #c4956a;
+  margin-top: 2px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.streakMsg {
+  font-size: 11px;
+  color: #d4a878;
+  margin-top: 3px;
+  font-style: italic;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.sectionTitle {
+  font-size: 10px;
+  color: #b5a898;
+  text-transform: uppercase;
+  letter-spacing: 1.3px;
+  margin-bottom: 8px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.emotionKey {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+}
+
+.emoPill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 8px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.emoSwatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}

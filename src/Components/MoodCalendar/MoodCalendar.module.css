@@ -1,0 +1,125 @@
+.card {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #ede6dc;
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.monthTitle {
+  font-family: 'Lora', serif;
+  font-size: 14px;
+  color: #7a6a5a;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hint {
+  font-size: 10px;
+  color: #c4b5a8;
+}
+
+.navBtns {
+  display: flex;
+  gap: 4px;
+}
+
+.navBtn {
+  background: #f5f0ea;
+  border: none;
+  border-radius: 6px;
+  width: 24px;
+  height: 24px;
+  font-size: 12px;
+  color: #a89888;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+
+.navBtn:hover {
+  background: #ede6dc;
+}
+
+.dayLabels {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 3px;
+  margin-bottom: 4px;
+}
+
+.dayLabel {
+  font-size: 10px;
+  color: #c4b5a8;
+  text-align: center;
+  padding: 2px 0;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.empty {
+  aspect-ratio: 1;
+}
+
+.cell {
+  aspect-ratio: 1;
+  border-radius: 8px;
+  border: 1px solid #ede6dc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: #a89888;
+  cursor: pointer;
+  background: #fdfaf6;
+  transition: transform 0.15s, box-shadow 0.15s;
+  position: relative;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.cell:hover:not(.future) {
+  transform: scale(1.08);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  z-index: 2;
+}
+
+.today {
+  border: 1.5px solid #b5a898 !important;
+  color: #7a6a5a;
+  font-weight: 600;
+}
+
+.future {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.moodIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1px;
+}
+
+.dayNum {
+  font-size: 10px;
+  line-height: 1;
+}

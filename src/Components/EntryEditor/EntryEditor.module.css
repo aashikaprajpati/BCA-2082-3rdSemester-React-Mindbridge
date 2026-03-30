@@ -1,0 +1,96 @@
+.box {
+  background: #fff;
+  border-radius: 14px;
+  border: 1.5px dashed #c4b5a8;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  transition: border-color 0.2s;
+}
+
+.box:focus-within {
+  border-color: #a89888;
+}
+
+.editing {
+  border-style: solid;
+  border-color: #b5a898;
+}
+
+.textarea {
+  width: 100%;
+  border: none;
+  background: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: #7a6a5a;
+  line-height: 1.7;
+  resize: none;
+  outline: none;
+  min-height: 80px;
+}
+
+.textarea::placeholder {
+  color: #c4b5a8;
+}
+
+.error {
+  font-size: 11px;
+  color: #c48888;
+  margin-top: 4px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  border-top: 1px solid #f0ebe4;
+  padding-top: 10px;
+}
+
+.charCount {
+  font-size: 10px;
+  color: #c4b5a8;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.btns {
+  display: flex;
+  gap: 8px;
+}
+
+.clearBtn,
+.saveBtn {
+  border: none;
+  border-radius: 10px;
+  padding: 6px 16px;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.clearBtn:active,
+.saveBtn:active {
+  transform: scale(0.97);
+}
+
+.clearBtn {
+  background: #f5f0ea;
+  color: #a89888;
+}
+
+.clearBtn:hover {
+  background: #ede6dc;
+}
+
+.saveBtn {
+  background: #d4c9f0;
+  color: #5a4a8a;
+}
+
+.saveBtn:hover {
+  background: #c4b4e8;
+}

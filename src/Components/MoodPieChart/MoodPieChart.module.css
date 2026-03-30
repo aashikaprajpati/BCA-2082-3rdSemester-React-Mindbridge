@@ -1,0 +1,59 @@
+.card {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #ede6dc;
+  padding: 14px;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pie {
+  flex-shrink: 0;
+}
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: #9c8e82;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.name {
+  flex: 1;
+}
+
+.pct {
+  font-weight: 500;
+  color: #7a6a5a;
+  font-size: 11px;
+  margin-left: auto;
+}
+
+.empty {
+  font-size: 12px;
+  color: #c4b5a8;
+  text-align: center;
+  font-style: italic;
+  padding: 12px 0;
+  font-family: 'DM Sans', sans-serif;
+}

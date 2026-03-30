@@ -1,0 +1,72 @@
+.card {
+  background: #fff;
+  border-radius: 13px;
+  border: 1px solid #ede6dc;
+  padding: 14px 16px;
+  transition: border-color 0.2s;
+}
+
+.card:hover {
+  border-color: #d4c8bc;
+}
+
+.compact {
+  padding: 11px 13px;
+}
+
+.date {
+  font-size: 10px;
+  color: #c4b5a8;
+  margin-bottom: 4px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.text {
+  font-size: 13px;
+  color: #7a6a5a;
+  line-height: 1.6;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.compact .text {
+  font-size: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+  justify-content: flex-end;
+}
+
+.editBtn,
+.deleteBtn {
+  font-size: 11px;
+  border: none;
+  border-radius: 8px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: background 0.15s;
+}
+
+.editBtn {
+  color: #a89888;
+  background: #f5f0ea;
+}
+
+.editBtn:hover {
+  background: #ede6dc;
+}
+
+.deleteBtn {
+  color: #c48888;
+  background: #fdf0f0;
+}
+
+.deleteBtn:hover {
+  background: #f8dede;
+}

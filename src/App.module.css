@@ -1,0 +1,73 @@
+.desktop {
+  background: #F0EBE3;
+  border-radius: 16px;
+  overflow: hidden;
+  font-family: 'DM Sans', sans-serif;
+  min-height: 700px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.topbar {
+  background: #FDFAF6;
+  border-bottom: 1px solid #e8e0d6;
+  padding: 0 32px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.brand {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.logo {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  color: #7a6a5a;
+  letter-spacing: 0.5px;
+}
+
+.tagline {
+  font-size: 12px;
+  color: #b5a898;
+  font-style: italic;
+}
+
+.nav {
+  display: flex;
+  gap: 28px;
+}
+
+.navLink {
+  font-size: 13px;
+  color: #a89888;
+  cursor: pointer;
+  padding: 4px 0;
+  background: none;
+  border: none;
+  border-bottom: 1.5px solid transparent;
+  font-family: 'DM Sans', sans-serif;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.navLink:hover {
+  color: #7a6a5a;
+}
+
+.navLink.active {
+  color: #7a6a5a;
+  border-bottom-color: #c4b5a8;
+}
+
+.dateLabel {
+  font-size: 12px;
+  color: #c4b5a8;
+  font-family: 'DM Sans', sans-serif;
+}
